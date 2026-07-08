@@ -1,0 +1,227 @@
+/* Register Page Styles */
+
+.register-viewport-container {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 70px); /* Center card below navigation */
+    padding: 3rem 1.5rem;
+}
+
+.register-card {
+    width: 100%;
+    max-width: 480px;
+    background-color: var(--color-card-bg);
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    border: 1px solid rgba(30, 58, 47, 0.03);
+    padding: 2.5rem;
+    text-align: center;
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.register-card-subtitle {
+    font-family: var(--font-body);
+    font-size: 0.75rem;
+    font-weight: 700;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+    color: var(--color-text-light);
+    margin-bottom: 0.4rem;
+    display: block;
+}
+
+.register-card h1 {
+    font-size: 2.2rem;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+    color: var(--color-primary);
+}
+
+.register-card-desc {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+    margin-bottom: 2.2rem;
+}
+
+.register-form {
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-row-split {
+    display: flex;
+    gap: 1rem;
+    margin-bottom: 1.2rem;
+}
+
+.form-row-split .form-group {
+    flex: 1;
+    margin-bottom: 0;
+}
+
+.form-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.form-input {
+    width: 100%;
+    background-color: #FDF1EE;
+    border: 1.5px solid rgba(30, 58, 47, 0.05);
+    border-radius: var(--border-radius-sm);
+    padding: 0.8rem 1rem;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--color-primary);
+    outline: none;
+    transition: var(--transition-fast);
+}
+
+.form-input:focus {
+    border-color: var(--color-primary);
+    background-color: var(--color-card-bg);
+    box-shadow: 0 0 0 3px rgba(30, 58, 47, 0.04);
+}
+
+/* Agreement Checkbox option styling */
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 0.5rem;
+    color: var(--color-text);
+    cursor: pointer;
+    user-select: none;
+    font-size: 0.82rem;
+    font-weight: 500;
+    margin: 1.2rem 0 1.8rem 0;
+}
+
+.checkbox-container input {
+    cursor: pointer;
+    accent-color: var(--color-primary);
+    width: 16px;
+    height: 16px;
+}
+
+.checkbox-container a {
+    color: var(--color-primary);
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+/* Custom Light Pink Blush Submit Button with Arrow Icon */
+.btn-register {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 0.5rem;
+    width: 100%;
+    background-color: #F8C3BD; /* Custom pink blush */
+    color: var(--color-primary); /* Forest green contrast text */
+    border: none;
+    padding: 0.9rem 2rem;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    letter-spacing: 0.5px;
+    box-shadow: var(--shadow-sm);
+}
+
+.btn-register svg {
+    transition: transform 0.3s ease;
+}
+
+.btn-register:hover {
+    background-color: #fca89d;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-register:hover svg {
+    transform: translateX(4px);
+}
+
+.btn-register:active {
+    transform: translateY(0);
+}
+
+.divider {
+    height: 1px;
+    background-color: rgba(30, 58, 47, 0.08);
+    margin: 1.8rem 0 1.5rem 0;
+}
+
+/* Sign In redirection link prompts */
+.login-prompt {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+}
+
+.login-link {
+    color: var(--color-primary);
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.login-link:hover {
+    color: var(--color-accent-hover);
+}
+
+/* Bottom Circular Flower Avatar Badge Decoration */
+.bottom-badge-wrapper {
+    display: flex;
+    justify-content: center;
+    margin-top: 2rem;
+}
+
+.bottom-badge-circle {
+    width: 76px;
+    height: 76px;
+    border-radius: 50%;
+    overflow: hidden;
+    box-shadow: var(--shadow-md);
+    border: 3px solid white;
+    background-color: white;
+    transition: transform 0.5s ease;
+}
+
+.bottom-badge-circle img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    display: block;
+}
+
+.bottom-badge-circle:hover {
+    transform: rotate(15deg) scale(1.08);
+}
+
+/* Responsive side-by-side forms */
+@media (max-width: 540px) {
+    .form-row-split {
+        flex-direction: column;
+        gap: 1.2rem;
+        margin-bottom: 0;
+    }
+    .form-row-split .form-group {
+        margin-bottom: 1.2rem;
+    }
+    .register-card {
+        padding: 2rem 1.5rem;
+    }
+}

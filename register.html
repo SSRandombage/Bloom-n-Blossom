@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Create a Bloom & Blossom account to join our floral community and manage your boutique orders and arrangements.">
+    <title>Register - Bloom & Blossom</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/register.css">
+</head>
+<body>
+
+    <!-- Header Navigation -->
+    <header>
+        <div class="container nav-container">
+            <a href="index.html" class="logo">Bloom & Blossom</a>
+            
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="flowers.html">Flowers</a></li>
+                <li><a href="order.html">Order</a></li>
+                <li><a href="about.html">About</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+
+            <div class="nav-icons">
+                <button class="icon-btn" aria-label="Search">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="11" cy="11" r="8"></circle>
+                        <path d="M21 21l-4.35-4.35"></path>
+                    </svg>
+                </button>
+                <a href="login.html" class="icon-btn" aria-label="Account" style="color: var(--color-primary); background-color: rgba(30, 58, 47, 0.05);">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M20 21v-2a4 4 0 00-4-4H8a4 4 0 00-4 4v2"></path>
+                        <circle cx="12" cy="7" r="4"></circle>
+                    </svg>
+                </a>
+                <a href="cart.html" class="icon-btn" aria-label="Cart">
+                    <svg width="20" height="20" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <circle cx="9" cy="21" r="1"></circle>
+                        <circle cx="20" cy="21" r="1"></circle>
+                        <path d="M1 1h4l2.68 13.39a2 2 0 002 1.61h9.72a2 2 0 002-1.61L23 6H6"></path>
+                    </svg>
+                    <span class="cart-badge" style="display: none;">0</span>
+                </a>
+                <button class="mobile-menu-btn" aria-label="Toggle menu">
+                    <svg width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M4 6h16M4 12h16M4 18h16"></path>
+                    </svg>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Main registration container -->
+    <main class="register-viewport-container">
+        
+        <!-- Registration Card -->
+        <div class="register-card">
+            <span class="register-card-subtitle">Bloom & Blossom</span>
+            <h1>Create Your Account</h1>
+            <p class="register-card-desc">Join our floral community</p>
+
+            <!-- Registration Form -->
+            <form class="register-form" id="register-form">
+                
+                <!-- Full Name -->
+                <div class="form-group">
+                    <label class="form-label" for="register-name">Full Name</label>
+                    <input type="text" id="register-name" class="form-input" placeholder="Enter your full name" required autocomplete="name">
+                </div>
+
+                <!-- Phone Number -->
+                <div class="form-group">
+                    <label class="form-label" for="register-phone">Phone Number</label>
+                    <input type="tel" id="register-phone" class="form-input" placeholder="+94 7X XXX XXXX" required autocomplete="tel">
+                </div>
+
+                <!-- Email Address -->
+                <div class="form-group">
+                    <label class="form-label" for="register-email">Email Address</label>
+                    <input type="email" id="register-email" class="form-input" placeholder="Enter your email" required autocomplete="email">
+                </div>
+
+                <!-- Password split row -->
+                <div class="form-row-split">
+                    <!-- Password -->
+                    <div class="form-group">
+                        <label class="form-label" for="register-password">Password</label>
+                        <input type="password" id="register-password" class="form-input" placeholder="Create a password" required autocomplete="new-password">
+                    </div>
+
+                    <!-- Confirm Password -->
+                    <div class="form-group">
+                        <label class="form-label" for="register-confirm-password">Confirm Password</label>
+                        <input type="password" id="register-confirm-password" class="form-input" placeholder="Repeat password" required autocomplete="new-password">
+                    </div>
+                </div>
+
+                <!-- Option: Agreement Box -->
+                <label class="checkbox-container">
+                    <input type="checkbox" id="agree-terms" required>
+                    <span>I agree to the <a href="#">Terms & Conditions</a> and <a href="#">Privacy Policy</a></span>
+                </label>
+
+                <!-- Custom styled button with right arrow icon -->
+                <button type="submit" class="btn-register">
+                    <span>Create Account</span>
+                    <svg width="18" height="18" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24">
+                        <path d="M5 12h14M12 5l7 7-7 7"></path>
+                    </svg>
+                </button>
+            </form>
+
+            <div class="divider"></div>
+
+            <!-- Redirection prompt -->
+            <p class="login-prompt">
+                Already have an account? <a href="login.html" class="login-link">Sign In</a>
+            </p>
+        </div>
+
+        <!-- Bottom Circular Badge -->
+        <div class="bottom-badge-wrapper">
+            <div class="bottom-badge-circle">
+                <img src="assets/blossom-blush.png" alt="Decorative pink rose flower circular badge">
+            </div>
+        </div>
+
+    </main>
+
+    <script src="js/app.js"></script>
+    <script src="js/register.js"></script>
+</body>
+</html>

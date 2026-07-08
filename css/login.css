@@ -1,0 +1,222 @@
+/* Login Page Styles */
+
+.login-viewport-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: calc(100vh - 70px); /* Centers card between header and page bottom */
+    padding: 3rem 1.5rem;
+}
+
+.login-card {
+    width: 100%;
+    max-width: 380px;
+    background-color: var(--color-card-bg);
+    border-radius: var(--border-radius-md);
+    box-shadow: var(--shadow-lg);
+    overflow: hidden;
+    border: 1px solid rgba(30, 58, 47, 0.03);
+    animation: fadeInUp 0.8s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.login-card-img-wrapper {
+    width: 100%;
+    height: 140px;
+    overflow: hidden;
+    background-color: #f0f0f0;
+}
+
+.login-card-img-wrapper img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.login-card-content {
+    padding: 2.2rem 2rem 2.5rem 2rem;
+    text-align: center;
+}
+
+.login-card-subtitle {
+    font-family: var(--font-headings);
+    font-size: 1rem;
+    font-style: italic;
+    color: var(--color-primary);
+    margin-bottom: 0.25rem;
+    opacity: 0.8;
+}
+
+.login-card h1 {
+    font-size: 2.1rem;
+    margin-bottom: 0.35rem;
+    font-weight: 600;
+}
+
+.login-card-desc {
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+    margin-bottom: 2rem;
+}
+
+.login-form {
+    text-align: left;
+}
+
+.form-group {
+    margin-bottom: 1.2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.4rem;
+}
+
+.form-label {
+    font-size: 0.75rem;
+    font-weight: 700;
+    color: var(--color-primary);
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}
+
+.form-input {
+    width: 100%;
+    background-color: #FDF1EE;
+    border: 1.5px solid rgba(30, 58, 47, 0.05);
+    border-radius: var(--border-radius-sm);
+    padding: 0.8rem 1rem;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    color: var(--color-primary);
+    outline: none;
+    transition: var(--transition-fast);
+}
+
+.form-input:focus {
+    border-color: var(--color-primary);
+    background-color: var(--color-card-bg);
+    box-shadow: 0 0 0 3px rgba(30, 58, 47, 0.04);
+}
+
+/* Password eye button toggles */
+.password-input-wrapper {
+    position: relative;
+    width: 100%;
+}
+
+.password-input-wrapper .form-input {
+    padding-right: 2.8rem;
+}
+
+.password-toggle-btn {
+    position: absolute;
+    right: 0.8rem;
+    top: 50%;
+    transform: translateY(-50%);
+    background: none;
+    border: none;
+    color: var(--color-text-light);
+    cursor: pointer;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 6px;
+    border-radius: 50%;
+    transition: var(--transition-fast);
+}
+
+.password-toggle-btn:hover {
+    color: var(--color-primary);
+    background-color: rgba(30, 58, 47, 0.05);
+}
+
+/* Remember me & forgot password styles */
+.form-options-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 1rem;
+    margin-bottom: 1.8rem;
+    font-size: 0.82rem;
+}
+
+.checkbox-container {
+    display: flex;
+    align-items: center;
+    gap: 0.4rem;
+    color: var(--color-text);
+    cursor: pointer;
+    user-select: none;
+    font-weight: 500;
+}
+
+.checkbox-container input {
+    cursor: pointer;
+    accent-color: var(--color-primary);
+    width: 15px;
+    height: 15px;
+}
+
+.forgot-pass-link {
+    color: var(--color-primary);
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.forgot-pass-link:hover {
+    color: var(--color-accent-hover);
+}
+
+/* Centered Forest green login button */
+.btn-login {
+    display: block;
+    width: 100%;
+    background-color: var(--color-primary);
+    color: white;
+    border: none;
+    padding: 0.9rem 2rem;
+    font-family: var(--font-body);
+    font-size: 0.95rem;
+    font-weight: 600;
+    border-radius: var(--border-radius-sm);
+    cursor: pointer;
+    transition: var(--transition-smooth);
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    text-align: center;
+}
+
+.btn-login:hover {
+    background-color: #2c5344;
+    transform: translateY(-2px);
+    box-shadow: var(--shadow-md);
+}
+
+.btn-login:active {
+    transform: translateY(0);
+}
+
+/* Register redirection footer links */
+.register-prompt {
+    margin-top: 1.8rem;
+    font-size: 0.85rem;
+    color: var(--color-text-light);
+}
+
+.register-link {
+    color: var(--color-primary);
+    text-decoration: underline;
+    font-weight: 600;
+}
+
+.register-link:hover {
+    color: var(--color-accent-hover);
+}
+
+/* Responsive adjustments */
+@media (max-width: 480px) {
+    .login-viewport-container {
+        padding: 1.5rem 1rem;
+    }
+    .login-card-content {
+        padding: 1.8rem 1.2rem;
+    }
+}
