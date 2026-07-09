@@ -154,6 +154,11 @@ document.addEventListener('DOMContentLoaded', () => {
                 // Add logout option to nav-links
                 const navLinks = document.querySelector('.nav-links');
                 if (navLinks) {
+                    if (sessionData.user.role === 'admin') {
+                        const adminLi = document.createElement('li');
+                        adminLi.innerHTML = `<a href="admin.html" style="color: var(--color-accent); font-weight: 600;">Admin Panel</a>`;
+                        navLinks.appendChild(adminLi);
+                    }
                     const logoutLi = document.createElement('li');
                     logoutLi.innerHTML = `<a href="#" id="nav-logout-btn">Logout</a>`;
                     navLinks.appendChild(logoutLi);

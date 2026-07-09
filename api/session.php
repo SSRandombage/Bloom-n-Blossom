@@ -12,7 +12,8 @@ if (isset($_SESSION['user_id'])) {
             'id' => $_SESSION['user_id'],
             'fullName' => $_SESSION['full_name'],
             'email' => $_SESSION['email'],
-            'phone' => $_SESSION['phone']
+            'phone' => $_SESSION['phone'],
+            'role' => $_SESSION['role'] ?? 'customer'
         ]
     ]);
 } else {

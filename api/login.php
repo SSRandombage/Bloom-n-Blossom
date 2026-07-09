@@ -48,6 +48,7 @@ try {
     $_SESSION['full_name'] = $user['full_name'];
     $_SESSION['email'] = $user['email'];
     $_SESSION['phone'] = $user['phone'];
+    $_SESSION['role'] = $user['role'];
 
     echo json_encode([
         'status' => 'success',
@@ -55,7 +56,8 @@ try {
         'user' => [
             'fullName' => $user['full_name'],
             'email' => $user['email'],
-            'phone' => $user['phone']
+            'phone' => $user['phone'],
+            'role' => $user['role']
         ]
     ]);
 
