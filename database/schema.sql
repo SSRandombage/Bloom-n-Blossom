@@ -5,6 +5,13 @@ USE `Blossom Database`;
 
 -- Drop existing tables if they exist to allow clean resets
 DROP TABLE IF EXISTS `order_items`;
+-- Bloom & Blossom Database Schema Setup
+-- Target Environment: MySQL / WampServer
+CREATE DATABASE IF NOT EXISTS `Blossom Database`;
+USE `Blossom Database`;
+
+-- Drop existing tables if they exist to allow clean resets
+DROP TABLE IF EXISTS `order_items`;
 DROP TABLE IF EXISTS `orders`;
 DROP TABLE IF EXISTS `products`;
 DROP TABLE IF EXISTS `users`;
@@ -18,6 +25,7 @@ CREATE TABLE IF NOT EXISTS `users` (
     `email` VARCHAR(100) NOT NULL UNIQUE,
     `phone` VARCHAR(20) NOT NULL,
     `password_hash` VARCHAR(255) NOT NULL,
+    `role` VARCHAR(20) NOT NULL DEFAULT 'customer',
     `created_at` TIMESTAMP DEFAULT CURRENT_TIMESTAMP
 ) ENGINE=InnoDB;
 
@@ -93,16 +101,22 @@ INSERT INTO `products` (`name`, `category`, `price`, `image_url`, `description`,
 
 -- Lilies (4 Items)
 ('White Serenity', 'lilies', 1700.00, 'assets/white-serenity.png', 'Elegant white lilies and orchids in a minimalist vase.', 30, TRUE),
-('Stargazer Dreams', 'lilies', 1100.00, 'assets/ex/gallery_yellow_dried.png', 'Aromatic pink stargazer lilies designed in an display box.', 25, FALSE),
+('Stargazer Dreams', 'lilies', 1100.00, 'assets/ex/stargazer_dreams.png', 'Aromatic pink stargazer lilies designed in an display box.', 25, FALSE),
 ('Golden Lily', 'lilies', 1900.00, 'assets/ex/boutique_golden_tropics.png', 'Sun-yellow lilies paired with contrasting purple irises.', 40, FALSE),
 ('Pink Grace', 'lilies', 1600.00, 'assets/ex/boutique_morning_ethereal.png', 'Delicate oriental pink lilies wrapped in handmade paper.', 35, FALSE),
 
 -- Tulips (Tulips - 4 Items)
 ('Royal Tulips', 'tulips', 1600.00, 'assets/royal-tulips.png', 'Fresh purple tulips expressing royalty and admiration.', 30, TRUE),
 ('Pink Pastels', 'tulips', 1800.00, 'assets/ex/boutique_petite_meadow.png', 'Soft pink Dutch tulips ideal for spring congratulations.', 35, FALSE),
-('Yellow Sunshine', 'tulips', 1400.00, 'assets/ex/gallery_yellow_dried.png', 'Vibrant yellow tulips bundled in white parchment.', 45, FALSE),
+('Yellow Sunshine', 'tulips', 1400.00, 'assets/ex/yellow_sunshine.png', 'Vibrant yellow tulips bundled in white parchment.', 45, FALSE),
 ('White Spring', 'tulips', 1500.00, 'assets/ex/boutique_ivory_serenity.png', 'Pure white tulips showcasing clarity and fresh beginnings.', 40, FALSE),
 
 -- Additional items
 ('Meadow Whisper', 'lilies', 1100.00, 'assets/meadow-whisper.png', 'A charming rustic basket filled with vibrant field flowers.', 20, TRUE),
 ('Velvet Romance', 'roses', 1500.00, 'assets/velvet-romance.png', 'Our signature romance arrangement featuring large velvet red roses.', 15, TRUE);
+
+-- ==========================================
+-- SEED DATA FOR USERS (ADMIN & CUSTOMERS)
+-- ==========================================
+INSERT INTO `users` (`full_name`, `email`, `phone`, `password_hash`, `role`) VALUES
+('Administrator', 'admin@gmail.com', '0771234567', '$2y$10$mzpw9VpHF20ItLKUIYiV1uXl9IfOtpgrkr6bYwNsYhwR4qe79Zj5C', 'admin');
